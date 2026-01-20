@@ -134,6 +134,7 @@ _G.FishItConfig = _G.FishItConfig or {
         ["Auto Buying"] = true,
         ["Buy List"] = {
             "Grass Rod",
+            "Lucky Rod",
             "Midnight Rod",
             "Astral Rod",
             "Ares Rod",
